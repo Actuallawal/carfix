@@ -1015,67 +1015,70 @@
   </section>
 
   <!-- Schedule Repair Process -->
-  <section class="schedule-section">
-    <div class="container">
-      <div class="schedule-header">
-        <h2>Take Our Word For It</h2>
-        <p>Your vehicle can be fixed… Affordably.</p>
-        <p><em>You get a 15% discount when you schedule and meet up with the appointment.</em></p>
+<section class="schedule-section" style="background:#fff;padding-bottom:100px;">
+  <div class="container">
+    <div class="schedule-header">
+      <h2>Take Our Word For It</h2>
+      <p>Your vehicle can be fixed… Affordably.</p>
+      <p><em>You get a 15% discount when you schedule and meet up with the appointment.</em></p>
+    </div>
+    
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-icon">
+          <img src="https://www.carfix.ng/wp-content/uploads/2020/12/roadhead.png" alt="Physical Evaluation" style="width: 40px; height: 40px; object-fit: contain;">
+        </div>
+        <h3>Physical Evaluation</h3>
+        <p>We check the problem and come up with the most effective, reliable and affordable repair action to take.</p>
       </div>
+      <div class="step">
+        <div class="step-icon">
+          <img src="https://www.carfix.ng/wp-content/uploads/2020/12/istockphoto-1005083360-170667a.png" alt="Repairs" style="width: 40px; height: 40px; object-fit: contain;">
+        </div>
+        <h3>Repairs</h3>
+        <p>The physical evaluation is followed up immediately with repairs or replacement of faulty and worn parts.</p>
+      </div>
+      <div class="step">
+        <div class="step-icon">
+          <img src="https://www.carfix.ng/wp-content/uploads/2020/12/approved-or-certified-medal-icon-award-symbol-vector-20606631-min.png" alt="Quality Test & Warranty" style="width: 40px; height: 40px; object-fit: contain;">
+        </div>
+        <h3>Quality Test & Warranty</h3>
+        <p>Our repairs are tested for quality and durability through several series of stress test, after which your vehicle is delivered back to you with warranty on the repairs.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WhatsApp Booking Form -->
+<section style="background:#fafafa;padding:60px 20px;margin-top:60px;">
+  <div style="max-width:500px;margin:auto;padding:30px;background:#ffffff;border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);">
+    <h2 style="text-align:center;color:#222;font-family:'Poppins',sans-serif;">Schedule Your Repair</h2>
+    <p style="text-align:center;font-size:14px;color:#555;">
+      Get a 15% discount when you schedule and meet your appointment
+    </p>
+
+    <form id="bookingForm" style="display:flex;flex-direction:column;gap:12px;margin-top:20px;">
+      <input type="text" id="name" placeholder="Your Name" required
+        style="padding:12px;border:1px solid #ccc;border-radius:8px;">
       
-      <div class="process-steps">
-        <div class="step">
-          <div class="step-icon">
-            <img src="https://www.carfix.ng/wp-content/uploads/2020/12/roadhead.png" alt="Physical Evaluation" style="width: 40px; height: 40px; object-fit: contain;">
-          </div>
-          <h3>Physical Evaluation</h3>
-          <p>We check the problem and come up with the most effective, reliable and affordable repair action to take.</p>
-        </div>
-        <div class="step">
-          <div class="step-icon">
-            <img src="https://www.carfix.ng/wp-content/uploads/2020/12/istockphoto-1005083360-170667a.png" alt="Repairs" style="width: 40px; height: 40px; object-fit: contain;">
-          </div>
-          <h3>Repairs</h3>
-          <p>The physical evaluation is followed up immediately with repairs or replacement of faulty and worn parts.</p>
-        </div>
-        <div class="step">
-          <div class="step-icon">
-            <img src="https://www.carfix.ng/wp-content/uploads/2020/12/approved-or-certified-medal-icon-award-symbol-vector-20606631-min.png" alt="Quality Test & Warranty" style="width: 40px; height: 40px; object-fit: contain;">
-          </div>
-          <h3>Quality Test & Warranty</h3>
-          <p>Our repairs are tested for quality and durability through several series of stress test, after which your vehicle is delivered back to you with warranty on the repairs.</p>
-        </div>
-      </div>
+      <input type="text" id="phone" placeholder="Your Phone Number" required
+        style="padding:12px;border:1px solid #ccc;border-radius:8px;">
+      
+      <input type="text" id="car" placeholder="Car Model (e.g. Toyota Camry 2018)" required
+        style="padding:12px;border:1px solid #ccc;border-radius:8px;">
 
-      <!-- WhatsApp Booking Form -->
-       <div class="schedule-container" id="schedule-form">
-<section style="max-width:500px;margin:40px auto;padding:20px;background:#f5f5f5;
-border-radius:12px;box-shadow:0 4px 10px rgba(0,0,0,0.1);margin-bottom:60px;">
-  <h2 style="text-align:center;color:#222;font-family:'Poppins',sans-serif;">Schedule Your Repair</h2>
-  <p style="text-align:center;font-size:14px;color:#555;">
-    Get a 15% discount when you schedule and meet your appointment
-  </p>
+      <textarea id="issue" rows="4" placeholder="Describe the issue" required
+        style="padding:12px;border:1px solid #ccc;border-radius:8px;"></textarea>
 
-  <form id="bookingForm" style="display:flex;flex-direction:column;gap:12px;margin-top:20px;">
-    <input type="text" id="name" placeholder="Your Name" required
-      style="padding:12px;border:1px solid #ccc;border-radius:8px;">
-    
-    <input type="text" id="phone" placeholder="Your Phone Number" required
-      style="padding:12px;border:1px solid #ccc;border-radius:8px;">
-    
-    <input type="text" id="car" placeholder="Car Model (e.g. Toyota Camry 2018)" required
-      style="padding:12px;border:1px solid #ccc;border-radius:8px;">
+      <button type="submit"
+        style="background:#25D366;color:#fff;padding:14px;border:none;border-radius:8px;cursor:pointer;font-weight:600;font-size:16px;">
+        Send on WhatsApp
+      </button>
+    </form>
 
-    <textarea id="issue" rows="4" placeholder="Describe the issue" required
-      style="padding:12px;border:1px solid #ccc;border-radius:8px;"></textarea>
-
-    <button type="submit"
-      style="background:#25D366;color:#fff;padding:14px;border:none;border-radius:8px;cursor:pointer;font-weight:600;font-size:16px;">
-      Send on WhatsApp
-    </button>
-  </form>
-
-  <p id="status" style="text-align:center;margin-top:12px;color:#444;font-size:13px;"></p>
+    <p id="status" style="text-align:center;margin-top:12px;color:#444;font-size:13px;"></p>
+  </div>
 </section>
 
 <script>
@@ -1103,42 +1106,6 @@ document.getElementById("bookingForm").addEventListener("submit", function(e) {
 });
 </script>
 
-
-
-      <!-- Schedule Form
-      <div class="schedule-container" id="schedule-form">
-        <div class="schedule-header">
-          <h2>Schedule Your Repair</h2>
-          <p>Get a 15% discount when you schedule and meet your appointment</p>
-        </div>
-        <form id="repairForm">
-          <div class="form-grid">
-            <div class="form-group">
-              <label for="location">Location</label>
-              <input type="text" id="location" name="location" required placeholder="Enter your location in Abuja">
-            </div>
-            <div class="form-group">
-              <label for="carBrand">Car Brand</label>
-              <input type="text" id="carBrand" name="carBrand" required placeholder="e.g., Toyota, Honda">
-            </div>
-            <div class="form-group">
-              <label for="carModel">Car Model</label>
-              <input type="text" id="carModel" name="carModel" required placeholder="e.g., Camry, Corolla">
-            </div>
-            <div class="form-group">
-              <label for="photo">Upload Photo (Optional)</label>
-              <input type="file" id="photo" name="photo" accept="image/*">
-            </div>
-            <div class="form-group full">
-              <label for="issue">Describe the Issue</label>
-              <textarea id="issue" name="issue" required placeholder="Please describe the problem you're experiencing with your vehicle..."></textarea>
-            </div>
-          </div>
-          <button type="submit" class="btn btn-primary submit-btn">Submit Repair Request</button>
-        </form>
-      </div>
-    </div>
-  </section> -->
 
   <!-- Contact -->
   <section id="contact" class="contact-section">
