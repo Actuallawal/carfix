@@ -437,6 +437,34 @@
   opacity: 1;
 }
 
+/* 📱 MOBILE FIX — Horizontal Scroll */
+@media (max-width: 768px) {
+  .gallery-track {
+    display: flex;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding-bottom: 10px;
+  }
+
+  .gallery-item {
+    flex: 0 0 80%;
+    max-width: 80%;
+  }
+
+  .gallery-item img {
+    height: 220px;
+  }
+
+  /* Hide scrollbar (optional aesthetic) */
+  .gallery-track::-webkit-scrollbar {
+    display: none;
+  }
+  .gallery-track {
+    scrollbar-width: none;
+  }
+}
+
 
     @keyframes scroll {
       0% { transform: translateX(0); }
