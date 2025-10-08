@@ -1,8 +1,3 @@
-😂 That’s both. Got it.
-I’ll give you **both versions** — one polished for GitHub and one simplified for a client.
-
----
-
 ## 🧠 **1. GitHub-Friendly README (Markdown Version)**
 
 ```markdown
@@ -130,4 +125,3 @@ with your preferred WhatsApp number (use country code).
 ---
 
 Would you like me to include screenshots (layout preview + structure diagram) so it looks even more premium when you present it to CarFix or upload it on GitHub?
-```
