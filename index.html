@@ -783,7 +783,7 @@
         <div class="cta-buttons">
           <a href="tel:+2347018999924" class="btn"><i class="fas fa-phone"></i> Call Now</a>
           <a href="https://wa.me/2347018999924" target="_blank" class="btn btn-whatsapp">WhatsApp</a>
-          <button class="btn btn-primary" onclick="document.getElementById('schedule-form').scrollIntoView({behavior: 'smooth'})">Book Repair</button>
+          <button class="btn btn-primary" onclick="document.querySelector('#whatsapp-form').scrollIntoView({behavior: 'smooth'})">Book Repair</button>
         </div>
       </div>
       <!-- Mobile Menu -->
@@ -799,13 +799,12 @@
         <div class="cta-buttons">
           <a href="tel:+2347018999924" class="btn"><i class="fas fa-phone"></i> Call Now</a>
           <a href="https://wa.me/2347018999924" target="_blank" class="btn btn-whatsapp">WhatsApp</a>
-          <button class="btn btn-primary" onclick="document.getElementById('schedule-form').scrollIntoView({behavior: 'smooth'})">Book Repair</button>
+          <button class="btn btn-primary" onclick="document.querySelector('#whatsapp-form').scrollIntoView({behavior: 'smooth'})">Book Repair</button>
         </div>
       </div>
     </div>
   </header>
 
-  <!-- Rest of your HTML content remains exactly the same from here -->
   <!-- Hero -->
   <section class="hero" id="home">
     <div class="container hero-content">
@@ -813,7 +812,7 @@
         <h1>Reliable Car Repairs <span>Made Simple</span></h1>
         <p>Book trusted mechanics near you in minutes.</p>
         <div class="hero-cta">
-          <button class="btn btn-primary" onclick="document.getElementById('schedule-form').scrollIntoView({behavior: 'smooth'})">
+          <button class="btn btn-primary" onclick="document.querySelector('#whatsapp-form').scrollIntoView({behavior: 'smooth'})">
             Schedule Your Repair <i class="fas fa-arrow-right"></i>
           </button>
           <a href="https://wa.me/2347018999924" target="_blank" class="btn btn-outline">
@@ -1108,7 +1107,7 @@
 </section>
 
 <!-- WhatsApp Booking Form -->
-<section style="background:#fafafa;padding:60px 20px;margin-top:60px;">
+<section id="whatsapp-form" id="whatsapp-form" style="background:#fafafa;padding:60px 20px;margin-top:60px;">
   <div style="max-width:500px;margin:auto;padding:30px;background:#ffffff;border-radius:12px;
   box-shadow:0 4px 10px rgba(0,0,0,0.1);">
     <h2 style="text-align:center;color:#222;font-family:'Poppins',sans-serif;">Schedule Your Repair</h2>
