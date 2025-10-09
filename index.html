@@ -466,52 +466,6 @@
 }
 
 
-    @keyframes scroll {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(calc(-50% - 0.75rem)); }
-    }
-
-    .gallery-item {
-      position: relative;
-      min-width: 280px;
-      height: 350px;
-      border-radius: 1rem;
-      overflow: hidden;
-      box-shadow: var(--shadow);
-      flex-shrink: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: #f3f4f6;
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: 100%;
-      object-fit: contain;
-      transition: var(--transition);
-      padding: 1rem;
-    }
-
-    .gallery-overlay {
-      position: absolute;
-      inset: 0;
-      background: rgba(0,0,0,0.4);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      transition: var(--transition);
-    }
-
-    .gallery-item:hover .gallery-overlay {
-      opacity: 1;
-    }
-
-    .gallery-item:hover img {
-      transform: scale(1.02);
-    }
-
     /* Schedule Repair */
     .schedule-section {
       background: linear-gradient(135deg, #dbeafe, #f3f4f6);
@@ -825,7 +779,7 @@
         </div>
       </div>
       <div class="hero-image">
-        <img src="https://www.carfix.ng/wp-content/uploads/2021/04/car_repair_shop-19.jpg" alt="Professional car repair service">
+        <img src="https://i.ibb.co/xSHrXVpF/cff.jpg" alt="Professional car repair service">
         <div class="warranty-badge">
           <i class="fas fa-shield-alt"></i>
           <div>90-Day Warranty</div>
@@ -886,7 +840,7 @@
           <p>If you have ever been worried about fixing your vehicle without getting the desired results, why not give CarFix Abuja a try and enjoy our warranty protection (Terms & Conditions Apply).</p>
         </div>
         <div class="warranty-image">
-          <img src="https://www.carfix.ng/wp-content/uploads/2021/04/car_repair_shop-19.jpg" alt="Quality car repairs with warranty">
+          <img src="https://i.ibb.co/Rkc02y12/cf.jpg" alt="Quality car repairs with warranty">
         </div>
       </div>
     </div>
@@ -1226,9 +1180,9 @@ document.getElementById("bookingForm").addEventListener("submit", function(e) {
     });
 
     // Close mobile menu when clicking any link
-    document.querySelectorAll('.mobile-menu a').forEach(link => {
-      link.addEventListener('click', () => {
-        mobileMenu.classList.remove('active');
+    document.querySelectorAll('.mobile-menu a, .mobile-menu .btn-primary').forEach(el => {
+  el.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
       });
     });
 
@@ -1352,5 +1306,7 @@ document.getElementById("bookingForm").addEventListener("submit", function(e) {
       }, 3000);
     });
   </script>
+
+  
 </body>
 </html>
